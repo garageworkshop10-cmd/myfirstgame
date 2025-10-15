@@ -1,0 +1,74 @@
+body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: black;
+    font-family: Arial, sans-serif;
+}
+
+.game-container {
+    position: relative;
+}
+
+.score-board, .lives {
+    color: white;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+#game-board {
+    display: grid;
+    grid-template-columns: repeat(20, 20px);
+    background-color: black;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.wall {
+    background-color: blue;
+    border: 1px solid darkblue;
+}
+
+.dot {
+    background-color: white;
+    border-radius: 50%;
+    width: 6px;
+    height: 6px;
+    margin: 7px;
+}
+
+.pacman {
+    background-color: yellow;
+    border-radius: 50%;
+    width: 18px;
+    height: 18px;
+    margin: 1px;
+    position: relative;
+}
+
+.ghost {
+    border-radius: 6px 6px 0 0;
+    width: 18px;
+    height: 18px;
+    margin: 1px;
+    position: relative;
+}
+
+.ghost.red {
+    background-color: red;
+}
+
+.ghost.pink {
+    background-color: #ffb8de;
+}
+
+.ghost.cyan {
+    background-color: #00ffff;
+}
+
+.empty {
+    background-color: black;
+}
